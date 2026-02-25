@@ -1,0 +1,55 @@
+/* Products.css - Luxury Admin Products */
+
+.product-search {
+  max-width: 220px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-light);
+}
+
+.product-table thead th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+  background: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.product-table tbody tr {
+  transition: var(--transition-base);
+}
+
+.product-table tbody tr:hover {
+  background: var(--bg-gold-light);
+}
+
+.product-thumb {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  padding: 4px;
+  background: var(--bg-tertiary);
+}
+
+.product-thumb-placeholder {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-md);
+  background: var(--bg-gold-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-light);
+}
+
+.product-name {
+  max-width: 200px;
+}
+
+.discount-badge {
+  font-size: 10px;
+  margin-left: 6px;
+  color: var(--accent-copper);
+}

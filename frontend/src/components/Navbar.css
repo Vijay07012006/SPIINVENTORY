@@ -1,0 +1,524 @@
+/* ══════════════════════════════════════════════════════════════
+   NAVBAR.CSS - TAJ HOTEL INSPIRED LUXURY NAVIGATION
+   ══════════════════════════════════════════════════════════════ */
+
+/* ── MAIN NAVBAR ── */
+.luxury-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding:10px 0;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-light);
+  transition: var(--transition-base);
+}
+
+.luxury-navbar.scrolled {
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: var(--shadow-md);
+  height: 70px;
+  border-bottom: 1px solid var(--border-gold);
+}
+
+/* ── LOGO SECTION ── */
+.navbar-logo {
+  transition: var(--transition-base);
+}
+
+.navbar-logo:hover {
+  transform: translateY(-2px);
+}
+
+.logo-container {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 2px solid var(--border-gold);
+  transition: var(--transition-base);
+}
+
+.luxury-navbar.scrolled .logo-container {
+  width: 45px;
+  height: 45px;
+}
+
+.logo-container:hover {
+  box-shadow: var(--shadow-gold);
+  border-color: var(--primary-gold);
+}
+
+.logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition-base);
+}
+
+.logo-img:hover {
+  transform: scale(1.05);
+}
+
+.logo-text-wrapper {
+  line-height: 1.2;
+}
+
+.logo-text {
+  font-family: var(--font-primary);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.5px;
+  display: block;
+  transition: var(--transition-base);
+}
+
+.luxury-navbar.scrolled .logo-text {
+  font-size: 18px;
+}
+
+.logo-tagline {
+  font-family: var(--font-secondary);
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: -2px;
+}
+
+/* ── NAVIGATION LINKS (DESKTOP) ── */
+.nav-links-desktop {
+  gap: 8px;
+}
+
+.nav-link-luxury {
+  font-family: var(--font-secondary);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: 8px 20px;
+  border-radius: var(--radius-full);
+  position: relative;
+  transition: var(--transition-base);
+  letter-spacing: 0.3px;
+}
+
+.nav-link-luxury::before {
+  content: '';
+  position: absolute;
+  bottom: 6px;
+  left: 20px;
+  right: 20px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--primary-gold), var(--primary-gold-dark));
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: var(--transition-base);
+  border-radius: 2px;
+}
+
+.nav-link-luxury:hover,
+.nav-link-luxury.active {
+  color: var(--primary-gold);
+  background: var(--bg-gold-light);
+}
+
+.nav-link-luxury:hover::before,
+.nav-link-luxury.active::before {
+  transform: scaleX(1);
+}
+
+.nav-link-admin {
+  color: var(--accent-copper);
+}
+
+.nav-link-admin:hover,
+.nav-link-admin.active {
+  color: var(--accent-copper);
+  background: rgba(184, 115, 51, 0.1);
+}
+
+/* ── NAVBAR ACTIONS ── */
+.navbar-actions {
+  gap: 12px;
+}
+
+/* Icon Button */
+.btn-icon-luxury {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+  transition: var(--transition-base);
+  border: 1px solid var(--border-light);
+}
+
+.btn-icon-luxury:hover {
+  background: var(--primary-gold);
+  color: var(--text-white);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-gold);
+  border-color: var(--primary-gold);
+}
+
+/* Cart Badge */
+.cart-badge {
+  top: -4px;
+  right: -4px;
+  background: linear-gradient(135deg, var(--danger), #c0392b);
+  color: var(--text-white);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-secondary);
+  border: 2px solid var(--bg-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ── HAMBURGER MENU (MOBILE) ── */
+.hamburger-luxury {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: var(--transition-base);
+  padding: 8px;
+}
+
+.hamburger-luxury:hover {
+  background: var(--bg-gold-light);
+  border-color: var(--primary-gold);
+}
+
+.hamburger-luxury span {
+  width: 24px;
+  height: 2.5px;
+  background: var(--text-primary);
+  border-radius: 2px;
+  transition: var(--transition-base);
+  display: block;
+}
+
+.hamburger-luxury.open span:nth-child(1) {
+  transform: rotate(45deg) translate(7px, 7px);
+  background: var(--primary-gold);
+}
+
+.hamburger-luxury.open span:nth-child(2) {
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+.hamburger-luxury.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+  background: var(--primary-gold);
+}
+
+/* ── MOBILE MENU ── */
+.mobile-menu-luxury {
+  position: fixed;
+  top: 80px;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-gold);
+  box-shadow: var(--shadow-lg);
+  z-index: 999;
+  max-height: 0;
+  overflow: hidden;
+  transition: var(--transition-slow);
+  opacity: 0;
+}
+
+.mobile-menu-luxury.open {
+  max-height: calc(100vh - 80px);
+  overflow-y: auto;
+  opacity: 1;
+}
+
+/* Mobile Navigation List */
+.mobile-nav-list {
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 1rem;
+}
+
+.mobile-nav-item {
+  margin-bottom: 4px;
+}
+
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-family: var(--font-secondary);
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  transition: var(--transition-base);
+  letter-spacing: 0.3px;
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link.active {
+  background: var(--bg-gold-light);
+  color: var(--primary-gold);
+  transform: translateX(8px);
+}
+
+.mobile-nav-link i {
+  font-size: 18px;
+}
+
+/* Mobile Actions */
+.mobile-actions {
+  padding-top: 1rem;
+}
+
+/* Mobile Overlay */
+.mobile-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(44, 36, 22, 0.5);
+  backdrop-filter: blur(4px);
+  z-index: 998;
+  animation: fadeIn 0.3s ease;
+}
+
+/* ── RESPONSIVE DESIGN ── */
+
+/* Large Tablets */
+@media (max-width: 991px) {
+  .luxury-navbar {
+    height: 70px;
+  }
+
+  .luxury-navbar.scrolled {
+    height: 65px;
+  }
+
+  .mobile-menu-luxury {
+    top: 70px;
+  }
+
+  .mobile-menu-luxury.open {
+    max-height: calc(100vh - 70px);
+  }
+}
+
+/* Medium Tablets */
+@media (max-width: 768px) {
+  .luxury-navbar {
+    height: 65px;
+    padding: 0 1rem;
+  }
+
+  .luxury-navbar.scrolled {
+    height: 60px;
+  }
+
+  .logo-container {
+    width: 42px;
+    height: 42px;
+  }
+
+  .luxury-navbar.scrolled .logo-container {
+    width: 38px;
+    height: 38px;
+  }
+
+  .mobile-menu-luxury {
+    top: 65px;
+  }
+
+  .mobile-menu-luxury.open {
+    max-height: calc(100vh - 65px);
+  }
+
+  .btn-icon-luxury {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .hamburger-luxury {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hamburger-luxury span {
+    width: 22px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 576px) {
+  .luxury-navbar {
+    height: 60px;
+  }
+
+  .luxury-navbar.scrolled {
+    height: 56px;
+  }
+
+  .logo-container {
+    width: 38px;
+    height: 38px;
+  }
+
+  .luxury-navbar.scrolled .logo-container {
+    width: 35px;
+    height: 35px;
+  }
+
+  .mobile-menu-luxury {
+    top: 60px;
+  }
+
+  .mobile-menu-luxury.open {
+    max-height: calc(100vh - 60px);
+  }
+
+  .mobile-nav-link {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
+  .btn-icon-luxury {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+
+  .cart-badge {
+    width: 18px;
+    height: 18px;
+    font-size: 10px;
+  }
+
+  .hamburger-luxury {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hamburger-luxury span {
+    width: 20px;
+    height: 2px;
+  }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 380px) {
+  .logo-text {
+    font-size: 16px;
+  }
+
+  .luxury-navbar.scrolled .logo-text {
+    font-size: 15px;
+  }
+
+  .logo-tagline {
+    font-size: 9px;
+  }
+}
+
+/* ── ACCESSIBILITY ENHANCEMENTS ── */
+.nav-link-luxury:focus,
+.btn-icon-luxury:focus,
+.hamburger-luxury:focus,
+.mobile-nav-link:focus {
+  outline: 2px solid var(--primary-gold);
+  outline-offset: 2px;
+}
+
+/* ── ANIMATION CLASSES ── */
+@keyframes slideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.mobile-menu-luxury.open {
+  animation: slideDown 0.3s ease-out;
+}
+
+/* ── PRINT STYLES ── */
+@media print {
+  .luxury-navbar,
+  .mobile-menu-luxury,
+  .mobile-overlay {
+    display: none !important;
+  }
+}
+
+/* ── HIGH CONTRAST MODE ── */
+@media (prefers-contrast: high) {
+  .luxury-navbar {
+    border-bottom: 2px solid var(--text-primary);
+  }
+
+  .nav-link-luxury,
+  .mobile-nav-link {
+    font-weight: 700;
+  }
+}
+
+/* ── REDUCED MOTION ── */
+@media (prefers-reduced-motion: reduce) {
+  .luxury-navbar,
+  .nav-link-luxury,
+  .btn-icon-luxury,
+  .hamburger-luxury,
+  .mobile-menu-luxury,
+  .mobile-nav-link,
+  .logo-container,
+  .logo-img {
+    transition: none;
+  }
+
+  .hamburger-luxury span {
+    transition: none;
+  }
+}
+
+/* ── DARK MODE SUPPORT (Optional) ── */
+@media (prefers-color-scheme: dark) {
+  /* Add dark mode styles if needed in future */
+}

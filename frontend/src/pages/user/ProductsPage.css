@@ -1,0 +1,42 @@
+/* ProductsPage.css */
+
+.products-page {
+  background: var(--bg-primary);
+  min-height: 100vh;
+  padding-top: 70px;
+}
+
+.products-hero {
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-light);
+  padding: 40px 0;
+}
+
+.luxury-input {
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+}
+
+.skeleton-card {
+  height: 340px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(
+    90deg,
+    #eee 25%,
+    #ddd 37%,
+    #eee 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 100% 0 }
+  100% { background-position: -100% 0 }
+}
+
+.pagination-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}

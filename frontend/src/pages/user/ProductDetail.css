@@ -1,0 +1,45 @@
+/* ProductDetail.css */
+
+.pd-page {
+  background: var(--bg-primary);
+  min-height: 100vh;
+  padding-top: 70px;
+}
+
+.pd-image-box {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  position: relative;
+}
+
+.pd-image {
+  max-height: 350px;
+  object-fit: contain;
+  transition: var(--transition-base);
+}
+
+.pd-image:hover {
+  transform: scale(1.05);
+}
+
+.pd-discount-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+.pd-placeholder {
+  font-size: 5rem;
+  opacity: 0.3;
+}
+
+.pd-tabs .nav-link {
+  color: var(--text-secondary);
+}
+
+.pd-tabs .nav-link.active {
+  color: var(--primary-gold);
+  border-color: var(--primary-gold);
+}

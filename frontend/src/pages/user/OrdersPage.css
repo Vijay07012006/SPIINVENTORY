@@ -1,0 +1,21 @@
+/* OrdersPage.css */
+
+.orders-page {
+  background: var(--bg-primary);
+  min-height: 100vh;
+  padding-top: 70px;
+}
+
+.order-card {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  transition: var(--transition-base);
+}
+
+.order-card:hover {
+  transform: translateY(-4px);
+}
+
+.order-card .border-bottom {
+  border-color: var(--border-light) !important;
+}

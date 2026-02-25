@@ -1,0 +1,50 @@
+/* AddProduct.css - Luxury Product Form */
+
+.gold-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--primary-gold);
+  font-weight: 600;
+}
+
+.luxury-input {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  transition: var(--transition-base);
+}
+
+.luxury-input:focus {
+  border-color: var(--primary-gold);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+}
+
+.upload-box {
+  border: 2px dashed var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+.upload-box:hover {
+  background: var(--bg-gold-light);
+  border-color: var(--primary-gold);
+}
+
+.preview-grid {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.preview-grid img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  padding: 6px;
+  background: var(--bg-tertiary);
+}

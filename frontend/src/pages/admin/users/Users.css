@@ -1,0 +1,41 @@
+/* Users.css - Luxury Admin Users */
+
+.user-search {
+  max-width: 260px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-light);
+}
+
+.users-table thead th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+  background: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border-light);
+  white-space: nowrap;
+}
+
+.users-table tbody tr {
+  transition: var(--transition-base);
+}
+
+.users-table tbody tr:hover {
+  background: var(--bg-gold-light);
+}
+
+.avatar-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    var(--primary-gold),
+    var(--accent-copper)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #fff;
+}

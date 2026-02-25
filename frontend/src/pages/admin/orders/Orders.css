@@ -1,0 +1,55 @@
+/* Orders.css - Luxury Admin Orders */
+
+.order-filter {
+  max-width: 200px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-light);
+}
+
+.order-card {
+  transition: var(--transition-base);
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.order-id {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: var(--primary-gold);
+  font-weight: 600;
+}
+
+.order-amount {
+  font-family: var(--font-primary);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--primary-gold);
+  margin-bottom: 4px;
+}
+
+.order-items {
+  border-top: 1px solid var(--border-light);
+  padding-top: 1rem;
+}
+
+.shipping-box {
+  background: var(--bg-tertiary);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.update-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.status-btn {
+  border-radius: var(--radius-full);
+}

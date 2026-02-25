@@ -1,0 +1,63 @@
+/* AdminHome.css - Luxury Dashboard */
+
+.dashboard-stat {
+  transition: var(--transition-base);
+}
+
+.dashboard-stat:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.stat-icon {
+  font-size: 2rem;
+}
+
+.stat-number {
+  font-family: var(--font-primary);
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.stat-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+}
+
+/* Quick Actions */
+.quick-action {
+  transition: var(--transition-base);
+}
+
+.quick-action:hover {
+  border-color: var(--primary-gold);
+  background: var(--bg-gold-light);
+}
+
+.quick-icon {
+  font-size: 1.5rem;
+}
+
+.quick-text {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Recent Orders */
+.recent-order {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-light);
+  transition: var(--transition-base);
+}
+
+.recent-order:last-child {
+  border-bottom: none;
+}
+
+.recent-order:hover {
+  background: var(--bg-gold-light);
+  border-radius: var(--radius-md);
+  padding-left: 10px;
+}
