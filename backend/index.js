@@ -1,4 +1,5 @@
 require('dotenv').config();
+try { require('./config/environment').validateEnvironment(); } catch { console.error('Required server configuration unavailable'); process.exit(1); }
 const express = require('express');
 const cors = require('cors');
 const helmet = require('helmet'); 
@@ -78,7 +79,7 @@ const startServer = async () => {
       console.log(`🔗 API Base: http://localhost:${PORT}/api\n`);
     });
   } catch (error) {
-    console.error('❌ Failed to start server:', error.message);
+    console.error('Failed to start server');
     process.exit(1);
   }
 };

@@ -7,7 +7,7 @@ const { adminAuth } = require('../middleware/auth');
 const generateToken = (payload, expiresIn) => jwt.sign(payload, process.env.JWT_SECRET, { expiresIn });
 
 // POST /api/admin/register
-router.post('/register', async (req, res) => {
+router.post('/register', adminAuth, async (req, res) => {
   try {
     const { name, email, password } = req.body;
     if (!name || !email || !password)
