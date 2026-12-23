@@ -3,6 +3,7 @@ const jwt = require('jsonwebtoken');
 // User auth middleware
 const userAuth = (req, res, next) => {
   try {
+    if(typeof process.env.JWT_SECRET!=="string"||process.env.JWT_SECRET.length<32)return res.status(503).json({success:false,message:"Authentication unavailable."});
     const authHeader = req.headers.authorization;
     const cookieToken = req.cookies?.userToken;
     
@@ -15,7 +16,7 @@ const userAuth = (req, res, next) => {
     }
 
     
-    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+    const decoded = jwt.verify(token, process.env.JWT_SECRET,{algorithms:["HS256"]});
     
     if (decoded.role !== 'user') {
       return res.status(403).json({ success: false, message: 'Access denied. Not a user token.' });
@@ -31,6 +32,7 @@ const userAuth = (req, res, next) => {
 // Admin auth middleware
 const adminAuth = (req, res, next) => {
   try {
+    if(typeof process.env.JWT_SECRET!=="string"||process.env.JWT_SECRET.length<32)return res.status(503).json({success:false,message:"Authentication unavailable."});
     const authHeader = req.headers.authorization;
     const cookieToken = req.cookies?.adminToken;
 
@@ -42,7 +44,7 @@ const adminAuth = (req, res, next) => {
       return res.status(401).json({ success: false, message: 'Access denied. No admin token.' });
     }
 
-    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+    const decoded = jwt.verify(token, process.env.JWT_SECRET,{algorithms:["HS256"]});
 
     if (decoded.role !== 'admin') {
       return res.status(403).json({ success: false, message: 'Access denied. Admin only.' });

@@ -2,7 +2,7 @@ const express = require('express');
 const router = express.Router();
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
-const { userAuth } = require('../middleware/auth');
+const { userAuth, adminAuth } = require('../middleware/auth');
 
 // Generate token
 const generateToken = (payload, expiresIn) => jwt.sign(payload, process.env.JWT_SECRET, { expiresIn });
@@ -114,7 +114,7 @@ router.put('/profile', userAuth, async (req, res) => {
 });
 
 // GET /api/user/all  (admin only - but kept here for simplicity)
-router.get('/all', async (req, res) => {
+router.get('/all', adminAuth, async (req, res) => {
   try {
     const users = await User.find({}).select('-password').sort({ createdAt: -1 });
     res.json({ success: true, users, total: users.length });
